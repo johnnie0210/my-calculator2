@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>계산기</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculator">
+    <div class="display">
+      <span class="display-text" id="display">0</span>
+      <button class="display-btn copy-btn" id="copyBtn" title="결과 복사">📋</button>
+      <button class="display-btn theme-btn" id="themeBtn" title="테마 전환">🌙</button>
+    </div>
+    <div class="buttons">
+      <button class="btn btn-function" data-action="clear">AC</button>
+      <button class="btn btn-function" data-action="toggle-sign">±</button>
+      <button class="btn btn-function" data-action="percent">%</button>
+      <button class="btn btn-operator" data-action="operator" data-value="/">÷</button>
+
+      <button class="btn btn-number" data-action="digit" data-value="7">7</button>
+      <button class="btn btn-number" data-action="digit" data-value="8">8</button>
+      <button class="btn btn-number" data-action="digit" data-value="9">9</button>
+      <button class="btn btn-operator" data-action="operator" data-value="*">×</button>
+
+      <button class="btn btn-number" data-action="digit" data-value="4">4</button>
+      <button class="btn btn-number" data-action="digit" data-value="5">5</button>
+      <button class="btn btn-number" data-action="digit" data-value="6">6</button>
+      <button class="btn btn-operator" data-action="operator" data-value="-">−</button>
+
+      <button class="btn btn-number" data-action="digit" data-value="1">1</button>
+      <button class="btn btn-number" data-action="digit" data-value="2">2</button>
+      <button class="btn btn-number" data-action="digit" data-value="3">3</button>
+      <button class="btn btn-operator" data-action="operator" data-value="+">+</button>
+
+      <button class="btn btn-number btn-zero" data-action="digit" data-value="0" style="grid-column: span 2">0</button>
+      <button class="btn btn-number" data-action="decimal">.</button>
+      <button class="btn btn-equals" data-action="equals">=</button>
+    </div>
+    <div class="history-bar" id="historyBar">
+      <button class="history-toggle-btn" id="historyToggleBtn">☰ 기록 <span class="history-count" id="historyCount">(0)</span></button>
+      <button class="history-clear-btn" id="historyClearBtn">비우기</button>
+    </div>
+    <div class="history-panel" id="historyPanel">
+      <div class="history-list" id="historyList"></div>
+      <div class="history-empty" id="historyEmpty">기록이 없습니다</div>
+    </div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>
